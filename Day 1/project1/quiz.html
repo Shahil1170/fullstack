@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz App</title>
+   <link rel="stylesheet" href="/Day 1/project1/style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>Quiz App</h1>
+        <p style="text-align:center;">Scroll down to answer!</p>
+
+        <div class="question">
+            <h3>1. What is 2 + 2?</h3>
+            
+            <input type="radio" name="q1" id="q1-a">
+            <label for="q1-a">3</label>
+
+            <input type="radio" name="q1" id="q1-b" class="correct">
+            <label for="q1-b">4</label>
+
+            <input type="radio" name="q1" id="q1-c">
+            <label for="q1-c">5</label>
+        </div>
+
+        <div class="question">
+            <h3>2. What allows you to style a webpage?</h3>
+
+            <input type="radio" name="q2" id="q2-a" class="correct">
+            <label for="q2-a">CSS</label>
+
+            <input type="radio" name="q2" id="q2-b">
+            <label for="q2-b">HTML</label>
+
+            <input type="radio" name="q2" id="q2-c">
+            <label for="q2-c">Python</label>
+        </div>
+
+        <div class="question">
+            <h3>3. Which tag makes text bold?</h3>
+
+            <input type="radio" name="q3" id="q3-a">
+            <label for="q3-a">&lt;p&gt;</label>
+
+            <input type="radio" name="q3" id="q3-b">
+            <label for="q3-b">&lt;br&gt;</label>
+
+            <input type="radio" name="q3" id="q3-c" class="correct">
+            <label for="q3-c">&lt;b&gt;</label>
+        </div>
+
+        <div class="question">
+            <h3>4. Where is the Great Pyramid?</h3>
+
+            <input type="radio" name="q4" id="q4-a" class="correct">
+            <label for="q4-a">Egypt</label>
+
+            <input type="radio" name="q4" id="q4-b">
+            <label for="q4-b">Mexico</label>
+
+            <input type="radio" name="q4" id="q4-c">
+            <label for="q4-c">China</label>
+        </div>
+
+        <div class="question">
+            <h3>5. Which animal says Meow?</h3>
+
+            <input type="radio" name="q5" id="q5-a">
+            <label for="q5-a">Dog</label>
+
+            <input type="radio" name="q5" id="q5-b" class="correct">
+            <label for="q5-b">Cat</label>
+
+            <input type="radio" name="q5" id="q5-c">
+            <label for="q5-c">Cow</label>
+        </div>
+    <div>
+        <input type="button" value="Submit" onclick="checkAnswers()">
+    </div>
+        <div class="result-area">
+            </div>
+
+    </div>
+
+</body>
+</html>
